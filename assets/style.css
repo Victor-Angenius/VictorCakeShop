@@ -1,0 +1,313 @@
+body {
+    background-color: #f8f0f0; /* Light background for a festive feel */
+    font-family: 'Arial', sans-serif;
+}
+
+h1 {
+    color: #9b1b30; /* Dark red for headings */
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.table {
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.table-dark {
+    background-color: #9b1b30; /* Dark red for table header */
+    color: white;
+}
+
+.table th, .table td {
+    padding: 15px;
+    text-align: center;
+}
+
+.table img {
+    border-radius: 5px; /* Rounded corners for images */
+}
+
+.btn-primary {
+    background-color: #c72c41; /* Red velvet color for buttons */
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: #a61e2d; /* Darker red on hover */
+}
+
+.btn-warning {
+    background-color: #f0ad4e; /* Yellow for edit button */
+}
+
+.btn-danger {
+    background-color: #d9534f; /* Red for delete button */
+}
+
+.btn-danger:hover, .btn-warning:hover {
+    opacity: 0.8; /* Slightly transparent on hover */
+}
+
+footer {
+    text-align: center;
+    margin-top: 20px;
+    color: #9b1b30; /* Dark red for footer text */
+}
+
+@media (max-width: 768px) {
+    .table {
+        font-size: 14px; /* Smaller font size for mobile */
+    }
+}
+
+/* Red Velvet, Christmas, Cake Shop Theme */
+body.bg-christmas {
+    background: linear-gradient(135deg, #fff0f5 0%, #ffe5ec 100%);
+    min-height: 100vh;
+    font-family: 'Segoe UI', 'Arial', sans-serif;
+}
+.cake-shop-card {
+    background: #fff;
+    border: 4px solid #d7263d;
+    border-radius: 32px;
+    box-shadow: 0 8px 32px rgba(215,38,61,0.15), 0 1.5px 0 #fff inset;
+    position: relative;
+    z-index: 1;
+}
+.cake-title {
+    font-family: 'Pacifico', cursive;
+    color: #d7263d;
+    text-shadow: 2px 2px 0 #fff, 0 4px 12px #d7263d44;
+    letter-spacing: 2px;
+}
+.text-redvelvet {
+    color: #d7263d !important;
+}
+.btn-redvelvet {
+    background: linear-gradient(90deg, #d7263d 60%, #a4133c 100%);
+    color: #fff;
+    border: none;
+    font-weight: bold;
+    box-shadow: 0 2px 8px #d7263d33;
+    border-radius: 20px;
+    transition: 0.2s;
+}
+.btn-redvelvet:hover {
+    background: linear-gradient(90deg, #a4133c 60%, #d7263d 100%);
+    color: #fff;
+    transform: scale(1.05);
+}
+.text-choco {
+    color: #6f4e37;
+}
+.cake-img {
+    border-radius: 16px;
+    border: 3px solid #d7263d33;
+    box-shadow: 0 2px 8px #d7263d22;
+    width: 90px;
+    height: 90px;
+    object-fit: cover;
+    background: #fff0f5;
+}
+.table-danger th {
+    background: linear-gradient(90deg, #d7263d 80%, #a4133c 100%) !important;
+    color: #fff !important;
+    font-size: 1.1rem;
+    letter-spacing: 1px;
+}
+.snow {
+    pointer-events: none;
+    position: fixed;
+    width: 100vw;
+    height: 100vh;
+    top: 0; left: 0;
+    z-index: 999;
+}
+.snowflake {
+    position: absolute;
+    top: -2em;
+    animation: snow-fall linear infinite;
+    user-select: none;
+}
+@keyframes snow-fall {
+    to {
+        transform: translateY(110vh);
+    }
+}
+::-webkit-scrollbar-thumb {
+    background: #d7263d55;
+    border-radius: 8px;
+}
+::-webkit-scrollbar {
+    width: 8px;
+    background: #fff0f5;
+}
+
+/* Ornamen sudut */
+.corner-decor {
+    position: fixed;
+    z-index: 1000;
+    width: 48px;
+    opacity: 0.85;
+}
+.top-left { top: 10px; left: 10px; }
+.top-right { top: 10px; right: 10px; }
+.bottom-left { bottom: 10px; left: 10px; }
+.bottom-right { bottom: 10px; right: 10px; }
+
+/* Lampu Natal animasi */
+.lampu-natal {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-bottom: 8px;
+}
+.lamp {
+    display: inline-block;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    box-shadow: 0 0 12px 2px #fff8;
+    animation: lamp-blink 1.2s infinite alternate;
+}
+.lamp-red { background: #d7263d; animation-delay: 0s; }
+.lamp-green { background: #3cb371; animation-delay: 0.3s; }
+.lamp-yellow { background: #ffe066; animation-delay: 0.6s; }
+.lamp-blue { background: #3a86ff; animation-delay: 0.9s; }
+@keyframes lamp-blink {
+    0% { opacity: 1; box-shadow: 0 0 12px 2px #fff8; }
+    100% { opacity: 0.5; box-shadow: 0 0 2px 0 #fff0; }
+}
+
+/* Promo banner */
+.promo-banner {
+    font-size: 1.1rem;
+    background: linear-gradient(90deg, #fff0f5 60%, #ffe5ec 100%);
+    border: 2px dashed #d7263d;
+    color: #d7263d;
+}
+
+/* Footer */
+.footer-cake {
+    background: #fff0f5;
+    border-top: 2px solid #d7263d33;
+    font-size: 1rem;
+}
+
+/* Testimoni Pelanggan */
+.testimoni-section {
+    background: linear-gradient(120deg, #fff0f5 80%, #ffe5ec 100%);
+    border: 2px solid #d7263d33;
+}
+.testimoni-card {
+    border: 2px dashed #d7263d22;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+.testimoni-card:hover {
+    transform: translateY(-6px) scale(1.03);
+    box-shadow: 0 8px 24px #d7263d22;
+}
+
+/* Animasi input dan tombol pada form */
+.form-control:focus {
+    border-color: #d7263d;
+    box-shadow: 0 0 0 0.2rem #d7263d33;
+    transition: box-shadow 0.3s, border-color 0.3s;
+}
+.btn-redvelvet, .btn-redvelvet:focus {
+    background: linear-gradient(90deg, #d7263d 70%, #ffe066 100%);
+    color: #fff;
+    border: none;
+    transition: transform 0.2s, box-shadow 0.2s;
+    box-shadow: 0 2px 8px #d7263d22;
+}
+.btn-redvelvet:hover {
+    transform: scale(1.06) rotate(-2deg);
+    box-shadow: 0 8px 24px #d7263d33;
+    background: linear-gradient(90deg, #ffe066 10%, #d7263d 100%);
+    color: #fff;
+}
+@keyframes input-pop {
+    0% { transform: scale(0.95); opacity: 0.5;}
+    100% { transform: scale(1); opacity: 1;}
+}
+.form-control, .btn-redvelvet {
+    animation: input-pop 0.5s;
+}
+
+/* Lampu Natal Realistis */
+.lampu-natal-realistic {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    margin-bottom: 18px;
+    position: relative;
+    z-index: 10;
+}
+.lamp-real {
+    display: inline-block;
+    width: 22px;
+    height: 32px;
+    border-radius: 50% 50% 60% 60% / 60% 60% 100% 100%;
+    margin-top: 8px;
+    box-shadow: 0 4px 16px 0 #fff8, 0 12px 0 -6px #4444;
+    border-bottom: 4px solid #333;
+    position: relative;
+    animation: lamp-blink-real 1.6s infinite alternate;
+    opacity: 0.92;
+}
+.lamp-real::before {
+    content: '';
+    display: block;
+    position: absolute;
+    top: -10px; left: 50%;
+    transform: translateX(-50%);
+    width: 10px; height: 10px;
+    background: #333;
+    border-radius: 50%;
+    z-index: 2;
+}
+.lamp-red    { background: #e63946; box-shadow: 0 0 24px 4px #e6394688, 0 12px 0 -6px #4444; animation-delay: 0s;}
+.lamp-green  { background: #38b000; box-shadow: 0 0 24px 4px #38b00088, 0 12px 0 -6px #4444; animation-delay: 0.4s;}
+.lamp-yellow { background: #ffe066; box-shadow: 0 0 24px 4px #ffe06688, 0 12px 0 -6px #4444; animation-delay: 0.8s;}
+.lamp-blue   { background: #3a86ff; box-shadow: 0 0 24px 4px #3a86ff88, 0 12px 0 -6px #4444; animation-delay: 1.2s;}
+
+@keyframes lamp-blink-real {
+    0%   { filter: brightness(0.7) blur(0px); opacity: 0.7; }
+    30%  { filter: brightness(1.2) blur(1px); opacity: 1; }
+    60%  { filter: brightness(1.5) blur(2px); opacity: 1; }
+    100% { filter: brightness(0.5) blur(0px); opacity: 0.6; }
+}
+
+body.bg-christmas {
+    min-height: 100vh;
+    background: linear-gradient(120deg, #fff0f5 0%, #ffe5ec 60%, #ffe066 100%);
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+}
+
+/* Grid produk */
+.produk-section .cake-showcase-card {
+    margin-bottom: 0;
+    min-height: 420px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    transition: transform 0.25s, box-shadow 0.25s;
+}
+.produk-section .cake-showcase-card:hover {
+    transform: scale(1.04) rotate(-2deg);
+    box-shadow: 0 16px 48px #d7263d33;
+    z-index: 2;
+}
+.produk-section .cake-showcase-img {
+    height: 180px;
+    object-fit: cover;
+    border-radius: 18px 18px 0 0;
+    box-shadow: 0 4px 24px #ffe06644;
+    transition: filter 0.3s;
+}
+.produk-section .cake-showcase-card:hover .cake-showcase-img {
+    filter: brightness(1.1) saturate(1.2);
+}
