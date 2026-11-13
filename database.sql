@@ -80,8 +80,8 @@ CREATE TABLE IF NOT EXISTS galeri (
 );
 
 INSERT INTO galeri (judul, gambar, deskripsi) VALUES
-('Red Velvet Christmas Cake', 'redvelvet1.jpg', 'Kue Red Velvet spesial Natal dengan dekorasi pohon cemara.'),
-('Chocolate Snow Cake', 'chocosnow.jpg', 'Kue coklat lembut dengan taburan gula salju, cocok untuk musim dingin.');
+('Red Velvet Christmas Cake', 'Red Velvet swiss roll.png', 'Kue Red Velvet spesial Natal dengan dekorasi pohon cemara.'),
+('Lamington', 'lamington.jpg', 'Kue coklat lembut dengan taburan gula salju, cocok untuk musim dingin.');
 
 CREATE TABLE IF NOT EXISTS kontak (
     id INT AUTO_INCREMENT PRIMARY KEY,
